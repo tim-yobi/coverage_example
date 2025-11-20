@@ -1,0 +1,4 @@
+load("@rules_scala//scala:scala.bzl", "scala_library")
+load("//tools/scala:scala_test.bzl", "scala_test")
+load("//tools/scala:scala_binary.bzl", "scala_binary")
+load("@rules_python//python:defs.bzl", "py_binary", "py_test")
